@@ -1,7 +1,7 @@
-﻿<Project Sdk="Microsoft.NET.Sdk">
+<Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
-    <TargetFramework>net8.0</TargetFramework>
+    <TargetFramework>net10.0</TargetFramework>
     <OutputPath>..\lib</OutputPath>
 	  <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
   </PropertyGroup>
@@ -11,7 +11,7 @@
   </ItemGroup>
 
   <ItemGroup>
-    <PackageReference Include="Stride.Graphics" Version="4.2.0.2121" PrivateAssets="all" />
+    <PackageReference Include="Stride.Graphics" Version="4.4.3" PrivateAssets="all" />
     <PackageReference Include="VL.Core" Version="2024.6.7" PrivateAssets="all" />
   </ItemGroup>
 

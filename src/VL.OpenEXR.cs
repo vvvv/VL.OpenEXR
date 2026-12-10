@@ -129,7 +129,7 @@ namespace OpenEXR
 
         private static Texture CreateTexture(nint data, int width, int height, PixelFormat format, GraphicsDevice device)
         {
-            var rowPitch = width * format.SizeInBytes();
+            var rowPitch = width * format.SizeInBytes;
             return Texture.New(
                 device,
                 TextureDescription.New2D(width, height, format, usage: GraphicsResourceUsage.Immutable),
